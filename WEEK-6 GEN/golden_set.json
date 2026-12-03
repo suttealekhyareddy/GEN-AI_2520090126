@@ -1,0 +1,212 @@
+[
+  {
+    "id": "Q001",
+    "question": "What is Artificial Intelligence?",
+    "expected_answer": "Artificial Intelligence is the ability of machines to perform tasks that normally require human intelligence.",
+    "keywords": ["artificial intelligence", "machines", "human intelligence"],
+    "source": "AI Fundamentals"
+  },
+  {
+    "id": "Q002",
+    "question": "What is Machine Learning?",
+    "expected_answer": "Machine Learning is a subset of AI that enables computers to learn from data and improve performance without explicit programming.",
+    "keywords": ["machine learning", "AI", "data", "learn"],
+    "source": "AI Fundamentals"
+  },
+  {
+    "id": "Q003",
+    "question": "What is Deep Learning?",
+    "expected_answer": "Deep Learning is a subset of machine learning that uses artificial neural networks with multiple layers.",
+    "keywords": ["deep learning", "machine learning", "neural networks", "layers"],
+    "source": "AI Fundamentals"
+  },
+  {
+    "id": "Q004",
+    "question": "What is Generative AI?",
+    "expected_answer": "Generative AI is a type of artificial intelligence that creates new content such as text, images, audio and code.",
+    "keywords": ["generative AI", "creates", "content", "text", "images"],
+    "source": "Generative AI"
+  },
+  {
+    "id": "Q005",
+    "question": "What is a Large Language Model?",
+    "expected_answer": "A Large Language Model is an AI model trained on large amounts of text data to understand and generate human language.",
+    "keywords": ["large language model", "AI model", "text data", "human language"],
+    "source": "LLM Fundamentals"
+  },
+  {
+    "id": "Q006",
+    "question": "What is Natural Language Processing?",
+    "expected_answer": "Natural Language Processing is a field of AI that enables computers to understand, interpret and generate human language.",
+    "keywords": ["natural language processing", "AI", "computers", "human language"],
+    "source": "NLP Fundamentals"
+  },
+  {
+    "id": "Q007",
+    "question": "What is a neural network?",
+    "expected_answer": "A neural network is a computing system inspired by the human brain that consists of interconnected artificial neurons.",
+    "keywords": ["neural network", "human brain", "neurons", "interconnected"],
+    "source": "Deep Learning"
+  },
+  {
+    "id": "Q008",
+    "question": "What is a prompt in Generative AI?",
+    "expected_answer": "A prompt is an instruction or input provided to an AI model to generate a response.",
+    "keywords": ["prompt", "instruction", "input", "AI model", "response"],
+    "source": "Prompt Engineering"
+  },
+  {
+    "id": "Q009",
+    "question": "What is Prompt Engineering?",
+    "expected_answer": "Prompt Engineering is the process of designing and refining inputs to obtain better outputs from AI models.",
+    "keywords": ["prompt engineering", "designing", "refining", "inputs", "outputs"],
+    "source": "Prompt Engineering"
+  },
+  {
+    "id": "Q010",
+    "question": "What is a chatbot?",
+    "expected_answer": "A chatbot is a software application that simulates human conversation through text or voice.",
+    "keywords": ["chatbot", "software", "human conversation", "text", "voice"],
+    "source": "AI Applications"
+  },
+  {
+    "id": "Q011",
+    "question": "What is supervised learning?",
+    "expected_answer": "Supervised learning is a machine learning approach in which a model learns from labeled training data.",
+    "keywords": ["supervised learning", "machine learning", "labeled", "training data"],
+    "source": "Machine Learning"
+  },
+  {
+    "id": "Q012",
+    "question": "What is unsupervised learning?",
+    "expected_answer": "Unsupervised learning is a machine learning technique that discovers patterns in unlabeled data.",
+    "keywords": ["unsupervised learning", "machine learning", "patterns", "unlabeled data"],
+    "source": "Machine Learning"
+  },
+  {
+    "id": "Q013",
+    "question": "What is reinforcement learning?",
+    "expected_answer": "Reinforcement learning is a machine learning method where an agent learns through interaction with an environment using rewards and penalties.",
+    "keywords": ["reinforcement learning", "agent", "environment", "rewards", "penalties"],
+    "source": "Machine Learning"
+  },
+  {
+    "id": "Q014",
+    "question": "What is a dataset?",
+    "expected_answer": "A dataset is a collection of related data used for analysis, training and testing machine learning models.",
+    "keywords": ["dataset", "collection", "data", "training", "testing"],
+    "source": "Data Fundamentals"
+  },
+  {
+    "id": "Q015",
+    "question": "What is model training?",
+    "expected_answer": "Model training is the process of teaching an AI model using data so it can learn patterns and make predictions.",
+    "keywords": ["model training", "AI model", "data", "patterns", "predictions"],
+    "source": "Machine Learning"
+  },
+  {
+    "id": "Q016",
+    "question": "What is model inference?",
+    "expected_answer": "Model inference is the process of using a trained machine learning model to generate predictions or outputs for new inputs.",
+    "keywords": ["model inference", "trained", "model", "predictions", "outputs"],
+    "source": "Machine Learning"
+  },
+  {
+    "id": "Q017",
+    "question": "What is an API?",
+    "expected_answer": "An API is an Application Programming Interface that allows different software applications to communicate with each other.",
+    "keywords": ["API", "Application Programming Interface", "software", "communicate"],
+    "source": "Software Fundamentals"
+  },
+  {
+    "id": "Q018",
+    "question": "What is Ollama?",
+    "expected_answer": "Ollama is a tool that allows users to run and manage large language models locally on their computers.",
+    "keywords": ["Ollama", "large language models", "locally", "computers"],
+    "source": "Ollama Documentation"
+  },
+  {
+    "id": "Q019",
+    "question": "What is an open-source AI model?",
+    "expected_answer": "An open-source AI model is a model whose code, weights or other components are made available under a license that permits specified uses and modifications.",
+    "keywords": ["open-source", "AI model", "code", "weights", "license"],
+    "source": "AI Fundamentals"
+  },
+  {
+    "id": "Q020",
+    "question": "What is a hallucination in Generative AI?",
+    "expected_answer": "An AI hallucination occurs when a model generates information that is incorrect, misleading or unsupported.",
+    "keywords": ["hallucination", "AI", "incorrect", "misleading", "unsupported"],
+    "source": "Generative AI"
+  },
+  {
+    "id": "Q021",
+    "question": "What is tokenization?",
+    "expected_answer": "Tokenization is the process of breaking text into smaller units called tokens that a language model can process.",
+    "keywords": ["tokenization", "text", "tokens", "language model"],
+    "source": "NLP Fundamentals"
+  },
+  {
+    "id": "Q022",
+    "question": "What is a token in a Large Language Model?",
+    "expected_answer": "A token is a unit of text, such as a word, part of a word or punctuation mark, processed by a language model.",
+    "keywords": ["token", "unit of text", "word", "punctuation", "language model"],
+    "source": "LLM Fundamentals"
+  },
+  {
+    "id": "Q023",
+    "question": "What is temperature in an LLM?",
+    "expected_answer": "Temperature is a parameter that controls the randomness of an LLM response. Lower values produce more predictable outputs, while higher values produce more varied outputs.",
+    "keywords": ["temperature", "parameter", "randomness", "predictable", "varied"],
+    "source": "LLM Configuration"
+  },
+  {
+    "id": "Q024",
+    "question": "What is a context window?",
+    "expected_answer": "A context window is the maximum amount of input and conversation information that a language model can process at one time.",
+    "keywords": ["context window", "maximum", "input", "conversation", "language model"],
+    "source": "LLM Fundamentals"
+  },
+  {
+    "id": "Q025",
+    "question": "What is Retrieval-Augmented Generation?",
+    "expected_answer": "Retrieval-Augmented Generation combines information retrieval with text generation to provide responses grounded in external information.",
+    "keywords": ["retrieval-augmented generation", "retrieval", "text generation", "external information"],
+    "source": "Generative AI"
+  },
+  {
+    "id": "Q026",
+    "question": "What is fine-tuning in machine learning?",
+    "expected_answer": "Fine-tuning is the process of further training a pre-trained model on a specific dataset to adapt it to a particular task.",
+    "keywords": ["fine-tuning", "pre-trained model", "training", "dataset", "task"],
+    "source": "Machine Learning"
+  },
+  {
+    "id": "Q027",
+    "question": "What is an AI benchmark?",
+    "expected_answer": "An AI benchmark is a standardized test or evaluation method used to measure and compare the performance of AI models.",
+    "keywords": ["AI benchmark", "evaluation", "measure", "compare", "performance"],
+    "source": "AI Evaluation"
+  },
+  {
+    "id": "Q028",
+    "question": "What is model monitoring?",
+    "expected_answer": "Model monitoring is the process of tracking an AI model's performance, reliability and behavior after deployment.",
+    "keywords": ["model monitoring", "tracking", "performance", "reliability", "deployment"],
+    "source": "LLM Monitoring"
+  },
+  {
+    "id": "Q029",
+    "question": "Why is AI evaluation important?",
+    "expected_answer": "AI evaluation is important because it measures accuracy, reliability, safety and overall model performance.",
+    "keywords": ["AI evaluation", "accuracy", "reliability", "safety", "performance"],
+    "source": "AI Evaluation"
+  },
+  {
+    "id": "Q030",
+    "question": "What is responsible AI?",
+    "expected_answer": "Responsible AI refers to developing and using AI systems in ways that are fair, transparent, accountable, safe and respectful of privacy.",
+    "keywords": ["responsible AI", "fair", "transparent", "accountable", "safe", "privacy"],
+    "source": "AI Ethics"
+  }
+]
